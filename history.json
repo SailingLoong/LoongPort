@@ -1,6 +1,6 @@
 {
   "repository": "SailingLoong/LoongPort",
-  "totalStars": 141,
+  "totalStars": 142,
   "points": [
     {
       "date": "2026-08-05",
@@ -161,6 +161,10 @@
     {
       "date": "2026-11-27",
       "stars": 141
+    },
+    {
+      "date": "2026-12-13",
+      "stars": 142
     }
   ]
 }
