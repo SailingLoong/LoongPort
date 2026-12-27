@@ -17,7 +17,7 @@ version = "6.27.0"
 # 各写一份，dependabot 只升主依赖段，依赖图分叉出两个单元、发版 arm64 腿
 # E0464（v3.27.0 / #397 / #505 三次实锤）。CI 的「Windows arm64 dep-graph
 # guard」步骤守着这条不变式。
-rquickjs = { version = "0.14", features = ["array-buffer", "classes"] }
+rquickjs = { version = "0.15", features = ["array-buffer", "classes"] }
 
 [package]
 # ⚠️ crate name 保持上游的 `cc-switch`，别改 —— 118 处引用、改了收益为零
